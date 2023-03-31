@@ -7,9 +7,9 @@
 
 ### We are making a few major assumptions here:
 1. We are using [raspberry pi 4 8gb](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) hardware.
-1. We are running [Rocket Pool "Native" mode](https://docs.rocketpool.net/guides/node/native.html) (without docker).
 1. We are choosing [Geth (Go-Ethereum)](https://geth.ethereum.org/) as our execution client.
 1. We are choosing [Lighthouse](https://lighthouse.sigmaprime.io/) as our consensus client.
+1. We are running [Rocket Pool "Native" mode](https://docs.rocketpool.net/guides/node/native.html) (without docker).
 1. We are choosing [Flashbots](https://www.flashbots.net/) for our MEV-boost relay.
 
 ## Guide Order
