@@ -13,6 +13,6 @@
 1. We are choosing [Flashbots](https://www.flashbots.net/) for our MEV-boost relay.
 
 ## Guide Order
-1. [Install Ubuntu](https://github.com/Ajay1559/rocketpool-on-arm/wiki/Install-Ubuntu-(eth-on-arm))
-1. [Install Services](https://github.com/Ajay1559/rocketpool-on-arm/wiki/Install-Solo-Staking-Services)
+1. [Install Ubuntu](https://github.com/Ajay1559/rocketpool-on-arm/wiki/Install-Linux-(ubuntu:-ethonaram))
+1. [Install Services](https://github.com/Ajay1559/rocketpool-on-arm/wiki/Install-Services-(native-mode))
 1. [Configure Rocket Pool](https://github.com/Ajay1559/rocketpool-on-arm/wiki/Configure-Rocket-Pool)
