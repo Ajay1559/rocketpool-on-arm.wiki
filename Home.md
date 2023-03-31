@@ -1,4 +1,4 @@
-# Welcome to the Rocket-Pool-on-ARM wiki!
+# Welcome to the RocketPool-On-ARM wiki!
 ## This is all heavily based on existing extensive guides:
 * https://ethereum-on-arm-documentation.readthedocs.io/en/latest/index.html
 * https://docs.rocketpool.net/guides/node/native.html
@@ -13,6 +13,6 @@
 1. We are choosing [Flashbots](https://www.flashbots.net/) for our MEV-boost relay.
 
 ## Guide Order
-1. [Install Ubuntu](https://github.com/Ajay1559/Rocket-Pool-on-ARM/wiki/Install-Ubuntu-(eth-on-arm))
-1. [Install Services](https://github.com/Ajay1559/Rocket-Pool-on-ARM/wiki/Install-Solo-Staking-Services)
-1. [Configure Rocket Pool](https://github.com/Ajay1559/Rocket-Pool-on-ARM/wiki/Configure-Rocket-Pool)
+1. [Install Ubuntu](https://github.com/Ajay1559/rocketpool-on-arm/wiki/Install-Ubuntu-(eth-on-arm))
+1. [Install Services](https://github.com/Ajay1559/rocketpool-on-arm/wiki/Install-Solo-Staking-Services)
+1. [Configure Rocket Pool](https://github.com/Ajay1559/rocketpool-on-arm/wiki/Configure-Rocket-Pool)
