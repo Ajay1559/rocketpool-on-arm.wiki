@@ -1,4 +1,4 @@
-# Welcome to the RocketPool-On-ARM wiki!
+# Welcome to the RocketPool on ARM wiki!
 ## This is all heavily based on existing extensive guides:
 * https://ethereum-on-arm-documentation.readthedocs.io/en/latest/index.html
 * https://docs.rocketpool.net/guides/node/native.html
