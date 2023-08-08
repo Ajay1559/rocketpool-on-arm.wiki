@@ -34,14 +34,14 @@ To run Rocket Pool "Native Mode" we need to run all the services ourselves just 
 1. if you ever with to watch the logs `sudo journalctl -u execution-chain -b -f`
 
 ## Lighthouse -> Consensus Client
-1. `sudo useradd -r -s /sbin/nologin beacon-chain`
-1. `sudo mkdir -p /home/beacon-chain/.ethereum`
-1. `sudo chown -R beacon-chain:beacon-chain /home/beacon-chain/`
-1. `sudo vi /etc/ethereum/beacon-chain.conf`
+1. `sudo useradd -r -s /sbin/nologin consensus-chain`
+1. `sudo mkdir -p /home/consensus-chain/.ethereum`
+1. `sudo chown -R consensus-chain:consensus-chain /home/consensus-chain/`
+1. `sudo vi /etc/ethereum/consensus-chain.conf`
 
         ARGS="beacon \
         --network mainnet \
-        --datadir /home/beacon-chain/.ethereum \
+        --datadir /home/consensus-chain/.ethereum \
         --eth1 \
         --http \
         --metrics \
@@ -50,23 +50,23 @@ To run Rocket Pool "Native Mode" we need to run all the services ourselves just 
         --execution-jwt /etc/ethereum/jwtsecret \
         --checkpoint-sync-url https://beaconstate.ethstaker.cc \
         --prune-payloads false"
-1. `sudo vi /usr/lib/systemd/system/beacon-chain.service`
+1. `sudo vi /usr/lib/systemd/system/consensus-chain.service`
 
         [Unit]
-        Description=Lighthouse Beacon chain daemon
+        Description=Lighthouse Consensus chain daemon
         After=network.target
 
         [Service]
-        EnvironmentFile=/etc/ethereum/beacon-chain.conf
+        EnvironmentFile=/etc/ethereum/consensus-chain.conf
         ExecStart=/usr/bin/lighthouse $ARGS
         Restart=always
-        User=beacon-chain
+        User=consensus-chain
 
         [Install]
         WantedBy=multi-user.target
 1. `sudo systemctl daemon-reload`
-1. if the service is not already running and enabled on startup: `sudo systemctl enable --now beacon-chain`
-1. if you ever with to watch the logs `sudo journalctl -u beacon-chain -b -f`
+1. if the service is not already running and enabled on startup: `sudo systemctl enable --now consensus-chain`
+1. if you ever with to watch the logs `sudo journalctl -u consensus-chain -b -f`
 
 ## Lighthouse -> Validator Client
 Some of these things will not work until rocket pool home folders & wallet are set up
