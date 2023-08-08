@@ -15,7 +15,9 @@
    * add/create file _/home/ethereum/.ssh/authorized_keys_
 1. sudo vi _/etc/ssh/sshd_config_
    * `Port [random_port_#]`
+   * `PasswordAuthentication no`
    * `ChallengeResponseAuthentication no`
+   * `PermitRootLogin no`
 
 ### SSH Config file
 * HowTo use [ssh config file](https://linuxize.com/post/using-the-ssh-config-file/)
