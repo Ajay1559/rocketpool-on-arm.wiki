@@ -102,7 +102,7 @@ Some of these things will not work until rocket pool home folders & wallet are s
 1. if the service is not already running and enabled on startup: `sudo systemctl enable --now validator@rocketpool`
 1. if you ever with to watch the logs `sudo journalctl -u validator@rocketpool -b -f`
 
-## LSD Client => Rocket Pool (Node Operator)
+## LSD Client (Node Operator) => Rocket Pool (Native mode)
 1. `sudo useradd -r -s /sbin/nologin rp`
 1. `sudo usermod -aG rp $USER` the default $USER is **ethereum**
 1. `sudo usermod -aG rp $VALIDATOR_CLIENT_USER` the default user is **validator**
