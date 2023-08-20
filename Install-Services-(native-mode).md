@@ -1,6 +1,6 @@
 To run Rocket Pool "Native Mode" we need to run all the services ourselves just like as if we were a solo staker ;) 
 
-## Geth -> Execution Client
+## Execution Client => Geth
 1. `sudo useradd -r -s /sbin/nologin execution-chain`
 1. `sudo mkdir -p /home/execution-chain/.ethereum`
 1. `sudo chown -R execution-chain:execution-chain /home/execution-chain/`
@@ -33,7 +33,7 @@ To run Rocket Pool "Native Mode" we need to run all the services ourselves just 
 1. if the service is not already running and enabled on startup: `sudo systemctl enable --now execution-chain`
 1. if you ever with to watch the logs `sudo journalctl -u execution-chain -b -f`
 
-## Lighthouse -> Consensus Client
+## Consensus Client => Lighthouse
 1. `sudo useradd -r -s /sbin/nologin consensus-chain`
 1. `sudo mkdir -p /home/consensus-chain/.ethereum`
 1. `sudo chown -R consensus-chain:consensus-chain /home/consensus-chain/`
@@ -68,7 +68,7 @@ To run Rocket Pool "Native Mode" we need to run all the services ourselves just 
 1. if the service is not already running and enabled on startup: `sudo systemctl enable --now consensus-chain`
 1. if you ever with to watch the logs `sudo journalctl -u consensus-chain -b -f`
 
-## Lighthouse -> Validator Client
+## Validator Client => Lighthouse
 Some of these things will not work until rocket pool home folders & wallet are set up
 1. `sudo useradd -r -s /sbin/nologin validator`
 1. `sudo mkdir -p /home/validator/.ethereum`
@@ -102,7 +102,7 @@ Some of these things will not work until rocket pool home folders & wallet are s
 1. if the service is not already running and enabled on startup: `sudo systemctl enable --now validator@rocketpool`
 1. if you ever with to watch the logs `sudo journalctl -u validator@rocketpool -b -f`
 
-## Rocket Pool -> Node Operator
+## LSD Client => Rocket Pool (Node Operator)
 1. `sudo useradd -r -s /sbin/nologin rp`
 1. `sudo usermod -aG rp $USER` the default $USER is **ethereum**
 1. `sudo usermod -aG rp $VALIDATOR_CLIENT_USER` the default user is **validator**
@@ -158,6 +158,6 @@ Some of these things will not work until rocket pool home folders & wallet are s
 1. if the service is not already running and enabled on startup: `sudo systemctl enable --now rp-node`
 1. if you ever with to watch the logs `sudo journalctl -u rp-node -b -f`
 
-## FlashBots -> MEV Relay
+## MEV Relay Client => Flashbots
 
 
