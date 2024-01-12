@@ -5,8 +5,8 @@
    1. let it run for at least 15min to an hour
       * run updates `sudo apt update && sudo apt list --upgradable`
          * `sudo apt upgrade -y`
-      * update hostname `sudo vi /etc/hostname`
-      * update timezone `sudo rm -rf /etc/localtime && sudo ln -s /usr/share/zoneinfo/[target_timezone] /etc/localtime`
+      * update hostname `hostnamectl set-hostname [new_hostname]` or `sudo vi /etc/hostname`
+      * update timezone `timedatectl set-timezone [America/New_York]` or `sudo rm -rf /etc/localtime && sudo ln -s /usr/share/zoneinfo/[target_timezone] /etc/localtime`
 
 ## SSH setup
 ### Generate keys
