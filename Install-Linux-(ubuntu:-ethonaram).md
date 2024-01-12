@@ -16,8 +16,8 @@
 1. sudo vi _/etc/ssh/sshd_config_
    * `Port [random_port_#]`
    * `PasswordAuthentication no`
-   * `ChallengeResponseAuthentication no`
    * `PermitRootLogin no`
+   * `ChallengeResponseAuthentication no` (Depricated?)
 
 ### SSH Config file
 * HowTo use [ssh config file](https://linuxize.com/post/using-the-ssh-config-file/)
