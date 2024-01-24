@@ -1,8 +1,9 @@
 ## LSD Client (Node Operator) => Rocket Pool (Native mode)
 1. `sudo useradd -r -s /sbin/nologin rp`
+1. `sudo mkdir /home/rocketpool`
+1. `sudo chmod g+w /home/rocketpool`
 1. `sudo usermod -aG rp $USER` the default $USER is **ethereum**
 1. `sudo usermod -aG rp $VALIDATOR_CLIENT_USER` the default user is **validator**
-1. `sudo mkdir /home/rocketpool`
 1. `sudo vi /etc/passwd` to set user _**rp**_ home dir to _**/home/rocketpool**_
 1. Create a `~/.profile` file in the daemon's home directory: (doesn't work? for now do this manually?)
 
