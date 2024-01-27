@@ -12,7 +12,8 @@
 ### Generate keys
 1. generate Ed25519 ssh key
    * `ssh-keygen -t ed25519 -C "[your_email_here]"`
-   * add/create file _/home/ethereum/.ssh/authorized_keys_
+   * `ssh-copy-id -i $HOME/.ssh/id_ed25519.pub username@node.ip.address`
+      * OR add/create file _/home/ethereum/.ssh/authorized_keys_
 1. sudo vi _/etc/ssh/sshd_config_
    * `Port [random_port_#]`
    * `PasswordAuthentication no`
