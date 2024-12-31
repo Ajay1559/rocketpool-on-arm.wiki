@@ -14,5 +14,5 @@
 
 ## Guide Order
 1. [Install Linux](https://github.com/Ajay1559/rocketpool-on-arm/wiki/Install-Linux-(ubuntu:-ethonaram)) on ARM
-1. [Install Services](https://github.com/Ajay1559/rocketpool-on-arm/wiki/Install-Services-(native-mode))
+1. Install Services: [Full Node](https://github.com/Ajay1559/rocketpool-on-arm/wiki/Install-Geth-&-Lighthouse-services) or [Archive](https://github.com/Ajay1559/rocketpool-on-arm/wiki/Install-Erigon-&-Nimbus-services-(archive-mode))
 1. [Configure Rocket Pool](https://github.com/Ajay1559/rocketpool-on-arm/wiki/Configure-Rocket-Pool)
