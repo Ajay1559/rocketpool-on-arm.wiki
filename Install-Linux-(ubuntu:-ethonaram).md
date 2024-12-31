@@ -61,13 +61,13 @@
     REMOTE_PORT=[port]
 ***
 
-* beacon-client -> geth: The default port is 8551
+* lighthouse -> geth: The default port is 8551
 * validator -> geth: The default port is 8545
-* validator -> beacon: The default port is 5052
+* validator -> lighthouse: The default port is 5052
 * beacon -> mev: The default port is 18550
 
 ### Overclocking Pi
-https://docs.rocketpool.net/guides/node/local/prepare-pi.html#overclocking-the-pi
+* https://docs.rocketpool.net/guides/node/local/prepare-pi.html#overclocking-the-pi
 ### Securing the node
-https://docs.rocketpool.net/guides/node/securing-your-node.html
-https://github.com/imthenachoman/How-To-Secure-A-Linux-Server
+* https://docs.rocketpool.net/guides/node/securing-your-node.html
+* https://github.com/imthenachoman/How-To-Secure-A-Linux-Server
